@@ -21,10 +21,4 @@ Just copy and paste into your global.css (index.css)
 
 ---
 
-## License
-
-This project is **MIT Licensed**. Feel free to use and modify it for your own projects.
-
----
-
 Made with ❤️ using **ShadCN/UI** and inspired by **Notion**.
